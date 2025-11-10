@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="73B3gnIYK0mWVKtwuR1TMg" Reference="PAEdYDCe9kCLGaGUqgrwow/EPUd30ixh0CF48dgCflfhw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="nseindia.com/get-quotes/equity" CVScreenId="1b0c25de-89d8-4cd4-84b6-fcd824505003" CvType="AnyWordGroup" DesignTimeRectangle="240, 537, 120, 39" ElementType="Text" FullSelectorArgument="&lt;webctrl id='quoteLtp' tag='SPAN' /&gt;" Guid="8ccafe0f-d388-4783-aede-df1a51fcc324" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Share Price Today, Stock Price, Live NSE News, Quotes, Tips – NSE India' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="55d074b89353d3722d74d2941655c9e0.png" xmlns="">0pBE70qbpyEm28Xsgz51K-Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1WCExtd_UEagH00655Ga-Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="nseindia.com" CVScreenId="1fa75fe3-765f-4895-a83f-bab9353f3704" CvElementArea="408, 353, 484, 53" CvType="InputBox" DesignTimeRectangle="411, 355, 429, 50" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" Guid="21cbe58a-68ff-40cb-87fa-f77a4ee67b1c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News &amp;amp;amp; Updates, Quotes- Nseindia.com' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1fa75fe3-765f-4895-a83f-bab9353f3704" CvElementArea="408, 353, 484, 53" CvType="InputBox" DesignTimeRectangle="839, 355, 51, 50" FullSelectorArgument="&lt;webctrl tag='SPAN' class='input-group-text search_icon' /&gt;" Guid="3819fbe3-76e9-4294-b195-a70f204d4ac9" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5447650941562899a683f723ce5361f3.png" xmlns="">0HoN81a9JnEiiGFcAa_vRTQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
