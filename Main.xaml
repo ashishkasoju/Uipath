@@ -118,7 +118,7 @@
       <AssemblyReference>CAEDA866C8F_normalis.mJU754ewtQG1YNX2U3M3dRc2</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1199.6000000000001,1946.4" sap2010:WorkflowViewState.IdRef="Sequence_3">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1199.6000000000001,2052" sap2010:WorkflowViewState.IdRef="Sequence_3">
     <Sequence.Variables>
       <Variable x:TypeArguments="sd:DataTable" Name="dt" />
     </Sequence.Variables>
@@ -127,26 +127,26 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:ReadRange Range="{x:Null}" WorkbookPathResource="{x:Null}" AddHeaders="True" DataTable="[dt]" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="536,120" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="Sheet1" WorkbookPath="stockIds.xlsx" />
-    <ui:OpenBrowser AutomaticallyDownloadWebDriver="{x:Null}" CommunicationMethod="{x:Null}" Hidden="{x:Null}" NewSession="{x:Null}" Private="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Open Browser" sap:VirtualizedContainerService.HintSize="536,1803.2" sap2010:WorkflowViewState.IdRef="OpenBrowser_1" Url="https://www.nseindia.com/">
+    <ui:ReadRange Range="{x:Null}" WorkbookPathResource="{x:Null}" AddHeaders="True" DataTable="[dt]" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="553.6,120" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="Sheet1" WorkbookPath="stockIds.xlsx" />
+    <ui:OpenBrowser AutomaticallyDownloadWebDriver="{x:Null}" CommunicationMethod="{x:Null}" Hidden="{x:Null}" NewSession="{x:Null}" Private="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Open Browser" sap:VirtualizedContainerService.HintSize="553.6,1908.8" sap2010:WorkflowViewState.IdRef="OpenBrowser_1" Url="https://www.nseindia.com/">
       <ui:OpenBrowser.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="ContextTarget" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="502.4,1654.4" sap2010:WorkflowViewState.IdRef="Sequence_4">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="520,1760" sap2010:WorkflowViewState.IdRef="Sequence_4">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="468.8,1594.4" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="486.4,1700" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
               <ui:ForEachRow.Body>
                 <ActivityAction x:TypeArguments="sd:DataRow">
                   <ActivityAction.Argument>
                     <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
                   </ActivityAction.Argument>
-                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="467.2,1421.6" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="484.8,1527.2" sap2010:WorkflowViewState.IdRef="Sequence_2">
                     <Sequence.Variables>
                       <Variable x:TypeArguments="x:String" Name="currentPrice" />
                       <Variable x:TypeArguments="x:Double" Name="percentage" />
@@ -156,9 +156,9 @@
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <ui:NavigateTo Browser="{x:Null}" DisplayName="Navigate To" sap:VirtualizedContainerService.HintSize="433.6,117.6" sap2010:WorkflowViewState.IdRef="NavigateTo_1" Url="[&quot;https://www.nseindia.com/get-quotes/equity?symbol=&quot;+CurrentRow(&quot;Stock&quot;).ToString]" />
-                    <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="433.6,122.4" sap2010:WorkflowViewState.IdRef="Delay_1" />
-                    <ui:GetValue ContinueOnError="{x:Null}" DisplayName="Get Text 'SPAN  quoteLtp'" sap:VirtualizedContainerService.HintSize="433.6,139.2" sap2010:WorkflowViewState.IdRef="GetValue_1">
+                    <ui:NavigateTo Browser="{x:Null}" DisplayName="Navigate To" sap:VirtualizedContainerService.HintSize="451.2,117.6" sap2010:WorkflowViewState.IdRef="NavigateTo_1" Url="[&quot;https://www.nseindia.com/get-quotes/equity?symbol=&quot;+CurrentRow(&quot;Stock&quot;).ToString]" />
+                    <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="451.2,122.4" sap2010:WorkflowViewState.IdRef="Delay_1" />
+                    <ui:GetValue ContinueOnError="{x:Null}" DisplayName="Get Text 'SPAN  quoteLtp'" sap:VirtualizedContainerService.HintSize="451.2,139.2" sap2010:WorkflowViewState.IdRef="GetValue_1">
                       <ui:GetValue.Target>
                         <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="e362d059-2f45-474c-8d4e-c871a02415db" InformativeScreenshot="25682a808b71b96cb0a324866a8000b1" Selector="&lt;webctrl id='quoteLtp' tag='SPAN' /&gt;">
                           <ui:Target.TimeoutMS>
@@ -173,7 +173,7 @@
                         <OutArgument x:TypeArguments="x:String">[currentPrice]</OutArgument>
                       </ui:GetValue.Value>
                     </ui:GetValue>
-                    <Assign sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_1">
+                    <Assign sap:VirtualizedContainerService.HintSize="451.2,113.6" sap2010:WorkflowViewState.IdRef="Assign_1">
                       <Assign.To>
                         <OutArgument x:TypeArguments="x:Double">[percentage]</OutArgument>
                       </Assign.To>
@@ -181,15 +181,15 @@
                         <InArgument x:TypeArguments="x:Double">[(Cint(currentPrice)-CInt(CurrentRow("Price Bought").tostring))/CInt(CurrentRow("Price Bought").tostring)]</InArgument>
                       </Assign.Value>
                     </Assign>
-                    <If Condition="[percentage*100 &gt; CInt(CurrentRow(&quot;Percentage&quot;).tostring)]" sap:VirtualizedContainerService.HintSize="433.6,755.2" sap2010:WorkflowViewState.IdRef="If_1">
+                    <If Condition="[percentage*100 &gt; CInt(CurrentRow(&quot;Percentage&quot;).tostring)]" sap:VirtualizedContainerService.HintSize="451.2,860.8" sap2010:WorkflowViewState.IdRef="If_1">
                       <If.Then>
-                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,527.2" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="449.6,632.8" sap2010:WorkflowViewState.IdRef="Sequence_5">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
-                          <isactr:ConnectorActivity Configuration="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" ConnectionId="26c6cf1c-7d32-4606-a129-0faeda866c8f" DisplayName="Send Channel Message" sap:VirtualizedContainerService.HintSize="382.4,467.2" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="5db80592-ff66-39b4-b0f2-20bc9d93b7e4">
+                          <isactr:ConnectorActivity Configuration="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" ConnectionId="26c6cf1c-7d32-4606-a129-0faeda866c8f" DisplayName="Send Channel Message" sap:VirtualizedContainerService.HintSize="416,572.8" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="5db80592-ff66-39b4-b0f2-20bc9d93b7e4">
                             <isactr:ConnectorActivity.FieldObjects>
                               <isactr:FieldObject Name="team_id" Type="FieldArgument">
                                 <isactr:FieldObject.Value>
@@ -237,7 +237,7 @@
                         </Sequence>
                       </If.Then>
                       <If.Else>
-                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89.6" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="449.6,89.6" sap2010:WorkflowViewState.IdRef="Sequence_6">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
