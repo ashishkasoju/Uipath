@@ -7,6 +7,7 @@
     "UiPath.Excel.Activities": "[3.2.0-preview]",
     "UiPath.IntegrationService.Activities": "[1.15.0]",
     "UiPath.System.Activities": "[25.4.4]",
+    "UiPath.Testing.Activities": "[25.10.0]",
     "UiPath.UIAutomation.Activities": "[25.10.10]"
   },
   "webServices": [],
@@ -45,10 +46,11 @@
     "fileInfoCollection": [
       {
         "editingStatus": "InProgress",
-        "testCaseId": "07f24555-7334-41d1-8fba-bfcc7ec104e3",
+        "testCaseId": "c64da6b7-afba-422f-b24a-a892741529dc",
+        "dataVariationFilePath": ".variations\\stockIds_Sheet1.json",
         "testCaseType": "TestCase",
         "executionTemplateInvokeIsolated": false,
-        "fileName": "TestCase.xaml"
+        "fileName": "TestCase1.xaml"
       }
     ],
     "saveToCloud": false
